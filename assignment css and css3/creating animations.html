@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #c5b0b0;
+  padding: 20px;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: #007bff;
+  border-radius: 10px;
+  animation: moveAndColor 4s linear infinite;
+}
+@keyframes moveAndColor {
+  0% {
+    transform: translateX(0);
+    background-color: #007bff;
+  }
+  50% {
+    transform: translateX(500px);
+    background-color: #28a745;
+  }
+  100% {
+    transform: translateX(0);
+    background-color: #007bff;
+  }
+}
+    </style>
+</head>
+<body>
+  <div class="box"></div>
+</body>
+</html>
